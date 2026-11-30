@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-18-blue) ![Easy](https://img.shields.io/badge/Easy-10-brightgreen) ![Medium](https://img.shields.io/badge/Medium-8-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-19-blue) ![Easy](https://img.shields.io/badge/Easy-11-brightgreen) ![Medium](https://img.shields.io/badge/Medium-8-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -22,6 +22,7 @@ Auto-synced by LeetSync.
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
 - [1431. Kids With the Greatest Number of Candies](./array/1431-kids-with-the-greatest-number-of-candies/) `Easy` – python3
+- [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 
 ### Binary Search
 
@@ -77,6 +78,10 @@ Auto-synced by LeetSync.
 
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 
+### Prefix Sum
+
+- [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
+
 ### Quickselect
 
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
@@ -106,6 +111,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
 - [1431. Kids With the Greatest Number of Candies](./array/1431-kids-with-the-greatest-number-of-candies/) `Easy` – python3
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3

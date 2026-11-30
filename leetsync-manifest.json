@@ -373,6 +373,26 @@
         }
       ],
       "updatedAt": "2026-11-23T15:13:06.813Z"
+    },
+    {
+      "slug": "running-sum-of-1d-array",
+      "title": "Running Sum of 1d Array",
+      "questionId": "1480",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "folder": "array/1480-running-sum-of-1d-array",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-11-30T16:05:52.124Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T16:05:52.125Z"
     }
   ],
   "badges": null
