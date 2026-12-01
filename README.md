@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-21-blue) ![Easy](https://img.shields.io/badge/Easy-13-brightgreen) ![Medium](https://img.shields.io/badge/Medium-8-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-22-blue) ![Easy](https://img.shields.io/badge/Easy-13-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -15,6 +15,7 @@ Auto-synced by LeetSync.
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
+- [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
@@ -45,6 +46,7 @@ Auto-synced by LeetSync.
 
 ### Divide and Conquer
 
+- [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 
 ### Euclidean Algorithm
@@ -70,6 +72,7 @@ Auto-synced by LeetSync.
 
 ### Heap (Priority Queue)
 
+- [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 
 ### Math
@@ -87,6 +90,7 @@ Auto-synced by LeetSync.
 
 ### Quickselect
 
+- [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 
 ### Sliding Window
@@ -96,6 +100,7 @@ Auto-synced by LeetSync.
 ### Sorting
 
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
+- [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
@@ -118,6 +123,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3

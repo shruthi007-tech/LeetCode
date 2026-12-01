@@ -433,6 +433,29 @@
         }
       ],
       "updatedAt": "2026-11-30T16:57:17.194Z"
+    },
+    {
+      "slug": "kth-largest-element-in-an-array",
+      "title": "Kth Largest Element in an Array",
+      "questionId": "215",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Quickselect"
+      ],
+      "folder": "array/0215-kth-largest-element-in-an-array",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-01T07:48:49.793Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T07:48:49.793Z"
     }
   ],
   "badges": null
