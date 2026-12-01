@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-22-blue) ![Easy](https://img.shields.io/badge/Easy-13-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-23-blue) ![Easy](https://img.shields.io/badge/Easy-14-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -110,6 +110,7 @@ Auto-synced by LeetSync.
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [125. Valid Palindrome](./two-pointers/0125-valid-palindrome/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
+- [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 
@@ -119,10 +120,12 @@ Auto-synced by LeetSync.
 - [125. Valid Palindrome](./two-pointers/0125-valid-palindrome/) `Easy` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
+- [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
 
 ## All Problems (most recent first)
 
+- [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3

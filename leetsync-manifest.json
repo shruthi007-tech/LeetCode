@@ -456,6 +456,26 @@
         }
       ],
       "updatedAt": "2026-12-01T07:48:49.793Z"
+    },
+    {
+      "slug": "reverse-string",
+      "title": "Reverse String",
+      "questionId": "344",
+      "difficulty": "Easy",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "folder": "two-pointers/0344-reverse-string",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-01T08:01:50.300Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T08:01:50.300Z"
     }
   ],
   "badges": null
