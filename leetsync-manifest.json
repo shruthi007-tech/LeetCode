@@ -476,6 +476,26 @@
         }
       ],
       "updatedAt": "2026-12-01T08:01:50.300Z"
+    },
+    {
+      "slug": "unique-number-of-occurrences",
+      "title": "Unique Number of Occurrences",
+      "questionId": "1207",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "folder": "array/1207-unique-number-of-occurrences",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-01T09:52:20.912Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T09:52:20.912Z"
     }
   ],
   "badges": null
