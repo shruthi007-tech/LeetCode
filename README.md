@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-24-blue) ![Easy](https://img.shields.io/badge/Easy-15-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-25-blue) ![Easy](https://img.shields.io/badge/Easy-16-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -24,6 +24,7 @@ Auto-synced by LeetSync.
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
+- [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
 - [1431. Kids With the Greatest Number of Candies](./array/1431-kids-with-the-greatest-number-of-candies/) `Easy` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
@@ -95,6 +96,10 @@ Auto-synced by LeetSync.
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 
+### Simulation
+
+- [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
+
 ### Sliding Window
 
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
@@ -127,6 +132,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
 - [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
