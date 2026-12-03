@@ -516,6 +516,26 @@
         }
       ],
       "updatedAt": "2026-12-02T17:34:28.008Z"
+    },
+    {
+      "slug": "toeplitz-matrix",
+      "title": "Toeplitz Matrix",
+      "questionId": "766",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "folder": "array/0766-toeplitz-matrix",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-03T16:41:57.478Z"
+        }
+      ],
+      "updatedAt": "2026-12-03T16:41:57.478Z"
     }
   ],
   "badges": null

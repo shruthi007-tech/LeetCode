@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-25-blue) ![Easy](https://img.shields.io/badge/Easy-16-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-26-blue) ![Easy](https://img.shields.io/badge/Easy-17-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -22,6 +22,7 @@ Auto-synced by LeetSync.
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
+- [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
 - [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
@@ -85,6 +86,7 @@ Auto-synced by LeetSync.
 ### Matrix
 
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
+- [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 
 ### Prefix Sum
 
@@ -132,6 +134,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
 - [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
