@@ -578,6 +578,26 @@
         }
       ],
       "updatedAt": "2026-12-05T11:25:24.522Z"
+    },
+    {
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "questionId": "1456",
+      "difficulty": "Medium",
+      "topics": [
+        "String",
+        "Sliding Window"
+      ],
+      "folder": "string/1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-05T13:49:31.369Z"
+        }
+      ],
+      "updatedAt": "2026-12-05T13:49:31.370Z"
     }
   ],
   "badges": null
