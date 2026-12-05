@@ -557,6 +557,27 @@
         }
       ],
       "updatedAt": "2026-12-05T11:03:46.205Z"
+    },
+    {
+      "slug": "is-subsequence",
+      "title": "Is Subsequence",
+      "questionId": "392",
+      "difficulty": "Easy",
+      "topics": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming"
+      ],
+      "folder": "two-pointers/0392-is-subsequence",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-05T11:25:24.521Z"
+        }
+      ],
+      "updatedAt": "2026-12-05T11:25:24.522Z"
     }
   ],
   "badges": null
