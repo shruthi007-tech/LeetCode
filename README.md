@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-26-blue) ![Easy](https://img.shields.io/badge/Easy-17-brightgreen) ![Medium](https://img.shields.io/badge/Medium-9-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-27-blue) ![Easy](https://img.shields.io/badge/Easy-17-brightgreen) ![Medium](https://img.shields.io/badge/Medium-10-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -18,6 +18,7 @@ Auto-synced by LeetSync.
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
+- [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
@@ -63,6 +64,7 @@ Auto-synced by LeetSync.
 ### Greedy
 
 - [11. Container With Most Water](./array/0011-container-with-most-water/) `Medium` – python3
+- [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 
 ### Hash Table
@@ -78,6 +80,10 @@ Auto-synced by LeetSync.
 
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+
+### Longest Increasing Subsequence
+
+- [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
 
 ### Math
 
@@ -134,6 +140,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3

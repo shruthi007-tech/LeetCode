@@ -536,6 +536,27 @@
         }
       ],
       "updatedAt": "2026-12-03T16:52:51.051Z"
+    },
+    {
+      "slug": "increasing-triplet-subsequence",
+      "title": "Increasing Triplet Subsequence",
+      "questionId": "334",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Longest Increasing Subsequence"
+      ],
+      "folder": "array/0334-increasing-triplet-subsequence",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-05T11:03:46.204Z"
+        }
+      ],
+      "updatedAt": "2026-12-05T11:03:46.205Z"
     }
   ],
   "badges": null
