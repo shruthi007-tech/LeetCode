@@ -598,6 +598,28 @@
         }
       ],
       "updatedAt": "2026-12-05T13:49:31.370Z"
+    },
+    {
+      "slug": "max-consecutive-ones-iii",
+      "title": "Max Consecutive Ones III",
+      "questionId": "1004",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "folder": "array/1004-max-consecutive-ones-iii",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-05T16:01:03.869Z"
+        }
+      ],
+      "updatedAt": "2026-12-05T16:01:03.869Z"
     }
   ],
   "badges": null

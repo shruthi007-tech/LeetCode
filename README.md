@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-29-blue) ![Easy](https://img.shields.io/badge/Easy-18-brightgreen) ![Medium](https://img.shields.io/badge/Medium-11-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-30-blue) ![Easy](https://img.shields.io/badge/Easy-18-brightgreen) ![Medium](https://img.shields.io/badge/Medium-12-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -25,6 +25,7 @@ Auto-synced by LeetSync.
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
+- [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
 - [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
 - [1431. Kids With the Greatest Number of Candies](./array/1431-kids-with-the-greatest-number-of-candies/) `Easy` – python3
@@ -39,6 +40,7 @@ Auto-synced by LeetSync.
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
+- [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 
 ### Bucket Sort
 
@@ -100,6 +102,7 @@ Auto-synced by LeetSync.
 
 ### Prefix Sum
 
+- [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 
@@ -115,6 +118,7 @@ Auto-synced by LeetSync.
 ### Sliding Window
 
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
+- [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
 
 ### Sorting
@@ -148,6 +152,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
 - [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
