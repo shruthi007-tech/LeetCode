@@ -620,6 +620,27 @@
         }
       ],
       "updatedAt": "2026-12-05T16:01:03.869Z"
+    },
+    {
+      "slug": "longest-subarray-of-1s-after-deleting-one-element",
+      "title": "Longest Subarray of 1's After Deleting One Element",
+      "questionId": "1493",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Sliding Window"
+      ],
+      "folder": "array/1493-longest-subarray-of-1s-after-deleting-one-element",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-05T16:29:28.505Z"
+        }
+      ],
+      "updatedAt": "2026-12-05T16:29:28.506Z"
     }
   ],
   "badges": null

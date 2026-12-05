@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-30-blue) ![Easy](https://img.shields.io/badge/Easy-18-brightgreen) ![Medium](https://img.shields.io/badge/Medium-12-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-31-blue) ![Easy](https://img.shields.io/badge/Easy-18-brightgreen) ![Medium](https://img.shields.io/badge/Medium-13-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -30,6 +30,7 @@ Auto-synced by LeetSync.
 - [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
 - [1431. Kids With the Greatest Number of Candies](./array/1431-kids-with-the-greatest-number-of-candies/) `Easy` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
+- [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 
 ### Binary Search
@@ -58,6 +59,7 @@ Auto-synced by LeetSync.
 ### Dynamic Programming
 
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
+- [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
 
 ### Euclidean Algorithm
 
@@ -120,6 +122,7 @@ Auto-synced by LeetSync.
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
+- [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
 
 ### Sorting
 
@@ -152,6 +155,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
