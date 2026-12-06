@@ -687,6 +687,26 @@
         }
       ],
       "updatedAt": "2026-12-06T12:30:25.799Z"
+    },
+    {
+      "slug": "matrix-diagonal-sum",
+      "title": "Matrix Diagonal Sum",
+      "questionId": "1572",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "folder": "array/1572-matrix-diagonal-sum",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-06T13:05:58.050Z"
+        }
+      ],
+      "updatedAt": "2026-12-06T13:05:58.050Z"
     }
   ],
   "badges": null

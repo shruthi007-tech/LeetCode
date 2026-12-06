@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-33-blue) ![Easy](https://img.shields.io/badge/Easy-19-brightgreen) ![Medium](https://img.shields.io/badge/Medium-14-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-34-blue) ![Easy](https://img.shields.io/badge/Easy-20-brightgreen) ![Medium](https://img.shields.io/badge/Medium-14-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -32,6 +32,7 @@ Auto-synced by LeetSync.
 - [1431. Kids With the Greatest Number of Candies](./array/1431-kids-with-the-greatest-number-of-candies/) `Easy` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
+- [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 
@@ -111,6 +112,7 @@ Auto-synced by LeetSync.
 
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
+- [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 
 ### Prefix Sum
 
@@ -168,6 +170,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
