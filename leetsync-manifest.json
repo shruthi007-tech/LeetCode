@@ -641,6 +641,28 @@
         }
       ],
       "updatedAt": "2026-12-05T16:29:28.506Z"
+    },
+    {
+      "slug": "max-number-of-k-sum-pairs",
+      "title": "Max Number of K-Sum Pairs",
+      "questionId": "1679",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "folder": "array/1679-max-number-of-k-sum-pairs",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-06T08:30:46.138Z"
+        }
+      ],
+      "updatedAt": "2026-12-06T08:30:46.139Z"
     }
   ],
   "badges": null

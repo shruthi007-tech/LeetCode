@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-31-blue) ![Easy](https://img.shields.io/badge/Easy-18-brightgreen) ![Medium](https://img.shields.io/badge/Medium-13-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-32-blue) ![Easy](https://img.shields.io/badge/Easy-18-brightgreen) ![Medium](https://img.shields.io/badge/Medium-14-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -31,6 +31,7 @@ Auto-synced by LeetSync.
 - [1431. Kids With the Greatest Number of Candies](./array/1431-kids-with-the-greatest-number-of-candies/) `Easy` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
+- [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 
 ### Binary Search
@@ -83,6 +84,7 @@ Auto-synced by LeetSync.
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
+- [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 
 ### Heap (Priority Queue)
 
@@ -131,6 +133,7 @@ Auto-synced by LeetSync.
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+- [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 
 ### String
 
@@ -152,9 +155,11 @@ Auto-synced by LeetSync.
 - [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
+- [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 
 ## All Problems (most recent first)
 
+- [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
