@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-32-blue) ![Easy](https://img.shields.io/badge/Easy-18-brightgreen) ![Medium](https://img.shields.io/badge/Medium-14-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-33-blue) ![Easy](https://img.shields.io/badge/Easy-19-brightgreen) ![Medium](https://img.shields.io/badge/Medium-14-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -17,6 +17,7 @@ Auto-synced by LeetSync.
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
+- [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
 - [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
@@ -40,9 +41,14 @@ Auto-synced by LeetSync.
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
+- [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
+
+### Bit Manipulation
+
+- [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 
 ### Bucket Sort
 
@@ -82,6 +88,7 @@ Auto-synced by LeetSync.
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
+- [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
@@ -97,6 +104,7 @@ Auto-synced by LeetSync.
 
 ### Math
 
+- [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 
 ### Matrix
@@ -132,6 +140,7 @@ Auto-synced by LeetSync.
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
+- [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 
@@ -159,6 +168,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
