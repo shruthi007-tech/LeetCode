@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-34-blue) ![Easy](https://img.shields.io/badge/Easy-20-brightgreen) ![Medium](https://img.shields.io/badge/Medium-14-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-35-blue) ![Easy](https://img.shields.io/badge/Easy-21-brightgreen) ![Medium](https://img.shields.io/badge/Medium-14-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 ## By Category
 
@@ -156,6 +156,7 @@ Auto-synced by LeetSync.
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
+- [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 
 ### Two Pointers
 
@@ -167,9 +168,11 @@ Auto-synced by LeetSync.
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
+- [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 
 ## All Problems (most recent first)
 
+- [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
