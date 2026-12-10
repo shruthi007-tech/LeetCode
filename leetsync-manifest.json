@@ -727,6 +727,28 @@
         }
       ],
       "updatedAt": "2026-12-07T12:11:31.490Z"
+    },
+    {
+      "slug": "longest-mountain-in-array",
+      "title": "Longest Mountain in Array",
+      "questionId": "845",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Dynamic Programming",
+        "Enumeration"
+      ],
+      "folder": "array/0845-longest-mountain-in-array",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-10T15:14:49.096Z"
+        }
+      ],
+      "updatedAt": "2026-12-10T15:14:49.097Z"
     }
   ],
   "badges": null
