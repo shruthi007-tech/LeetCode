@@ -749,6 +749,29 @@
         }
       ],
       "updatedAt": "2026-12-10T15:14:49.097Z"
+    },
+    {
+      "slug": "trapping-rain-water",
+      "title": "Trapping Rain Water",
+      "questionId": "42",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Dynamic Programming",
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "folder": "array/0042-trapping-rain-water",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-10T16:13:45.765Z"
+        }
+      ],
+      "updatedAt": "2026-12-10T16:13:45.766Z"
     }
   ],
   "badges": null

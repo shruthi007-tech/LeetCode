@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-36-blue) ![Easy](https://img.shields.io/badge/Easy-21-brightgreen) ![Medium](https://img.shields.io/badge/Medium-15-yellow) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-37-blue) ![Easy](https://img.shields.io/badge/Easy-21-brightgreen) ![Medium](https://img.shields.io/badge/Medium-15-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -11,6 +11,7 @@ Auto-synced by LeetSync.
 - [1. Two Sum](./array/0001-two-sum/) `Easy` – python3
 - [11. Container With Most Water](./array/0011-container-with-most-water/) `Medium` – python3
 - [33. Search in Rotated Sorted Array](./array/0033-search-in-rotated-sorted-array/) `Medium` – python3
+- [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
@@ -67,6 +68,7 @@ Auto-synced by LeetSync.
 
 ### Dynamic Programming
 
+- [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
@@ -120,6 +122,10 @@ Auto-synced by LeetSync.
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 
+### Monotonic Stack
+
+- [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+
 ### Prefix Sum
 
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
@@ -152,6 +158,10 @@ Auto-synced by LeetSync.
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 
+### Stack
+
+- [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+
 ### String
 
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
@@ -167,6 +177,7 @@ Auto-synced by LeetSync.
 ### Two Pointers
 
 - [11. Container With Most Water](./array/0011-container-with-most-water/) `Medium` – python3
+- [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [125. Valid Palindrome](./two-pointers/0125-valid-palindrome/) `Easy` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
@@ -179,6 +190,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
