@@ -192,6 +192,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
@@ -222,7 +223,6 @@ Auto-synced by LeetSync.
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 - [1. Two Sum](./array/0001-two-sum/) `Easy` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
-- [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [33. Search in Rotated Sorted Array](./array/0033-search-in-rotated-sorted-array/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3

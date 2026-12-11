@@ -34,9 +34,9 @@ Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `f
 ```py
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        return sorted(s)==sorted(t)
+        return Counter(s)==Counter(t)
         
 ```
 
-*Runtime: 18 ms · Memory: 20.1 MB*
+*Runtime: 5 ms · Memory: 19.3 MB*
 
