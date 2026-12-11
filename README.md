@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-38-blue) ![Easy](https://img.shields.io/badge/Easy-22-brightgreen) ![Medium](https://img.shields.io/badge/Medium-15-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-39-blue) ![Easy](https://img.shields.io/badge/Easy-22-brightgreen) ![Medium](https://img.shields.io/badge/Medium-16-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -22,6 +22,7 @@ Auto-synced by LeetSync.
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
 - [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+- [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
@@ -99,6 +100,7 @@ Auto-synced by LeetSync.
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+- [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
@@ -129,6 +131,7 @@ Auto-synced by LeetSync.
 
 ### Prefix Sum
 
+- [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
@@ -192,6 +195,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3

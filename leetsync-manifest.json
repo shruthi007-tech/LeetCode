@@ -792,6 +792,27 @@
         }
       ],
       "updatedAt": "2026-12-11T03:25:39.364Z"
+    },
+    {
+      "slug": "subarray-sum-equals-k",
+      "title": "Subarray Sum Equals K",
+      "questionId": "560",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "folder": "array/0560-subarray-sum-equals-k",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-11T06:21:19.180Z"
+        }
+      ],
+      "updatedAt": "2026-12-11T06:21:19.181Z"
     }
   ],
   "badges": null
