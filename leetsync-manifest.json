@@ -835,6 +835,28 @@
         }
       ],
       "updatedAt": "2026-12-11T07:09:00.212Z"
+    },
+    {
+      "slug": "find-players-with-zero-or-one-losses",
+      "title": "Find Players With Zero or One Losses",
+      "questionId": "2225",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting"
+      ],
+      "folder": "array/2225-find-players-with-zero-or-one-losses",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-11T10:09:55.167Z"
+        }
+      ],
+      "updatedAt": "2026-12-11T10:09:55.168Z"
     }
   ],
   "badges": null
