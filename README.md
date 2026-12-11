@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-37-blue) ![Easy](https://img.shields.io/badge/Easy-21-brightgreen) ![Medium](https://img.shields.io/badge/Medium-15-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-38-blue) ![Easy](https://img.shields.io/badge/Easy-22-brightgreen) ![Medium](https://img.shields.io/badge/Medium-15-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -99,6 +99,7 @@ Auto-synced by LeetSync.
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+- [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 
@@ -170,6 +171,7 @@ Auto-synced by LeetSync.
 - [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
+- [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
@@ -190,6 +192,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3

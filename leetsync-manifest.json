@@ -772,6 +772,26 @@
         }
       ],
       "updatedAt": "2026-12-10T16:13:45.766Z"
+    },
+    {
+      "slug": "jewels-and-stones",
+      "title": "Jewels and Stones",
+      "questionId": "771",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "folder": "hash-table/0771-jewels-and-stones",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-11T03:20:31.584Z"
+        }
+      ],
+      "updatedAt": "2026-12-11T03:20:31.584Z"
     }
   ],
   "badges": null
