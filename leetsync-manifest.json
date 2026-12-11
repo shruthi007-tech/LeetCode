@@ -813,6 +813,28 @@
         }
       ],
       "updatedAt": "2026-12-11T06:21:19.181Z"
+    },
+    {
+      "slug": "minimum-size-subarray-sum",
+      "title": "Minimum Size Subarray Sum",
+      "questionId": "209",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "folder": "array/0209-minimum-size-subarray-sum",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-11T07:09:00.212Z"
+        }
+      ],
+      "updatedAt": "2026-12-11T07:09:00.212Z"
     }
   ],
   "badges": null
