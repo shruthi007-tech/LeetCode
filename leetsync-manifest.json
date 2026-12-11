@@ -857,6 +857,26 @@
         }
       ],
       "updatedAt": "2026-12-11T10:09:55.168Z"
+    },
+    {
+      "slug": "isomorphic-strings",
+      "title": "Isomorphic Strings",
+      "questionId": "205",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "String"
+      ],
+      "folder": "hash-table/0205-isomorphic-strings",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-11T16:05:16.592Z"
+        }
+      ],
+      "updatedAt": "2026-12-11T16:05:16.592Z"
     }
   ],
   "badges": null

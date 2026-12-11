@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-41-blue) ![Easy](https://img.shields.io/badge/Easy-22-brightgreen) ![Medium](https://img.shields.io/badge/Medium-18-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-42-blue) ![Easy](https://img.shields.io/badge/Easy-23-brightgreen) ![Medium](https://img.shields.io/badge/Medium-18-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -100,6 +100,7 @@ Auto-synced by LeetSync.
 
 - [1. Two Sum](./array/0001-two-sum/) `Easy` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
+- [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
@@ -178,6 +179,7 @@ Auto-synced by LeetSync.
 
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [125. Valid Palindrome](./two-pointers/0125-valid-palindrome/) `Easy` – python3
+- [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
@@ -203,6 +205,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
 - [209. Minimum Size Subarray Sum](./array/0209-minimum-size-subarray-sum/) `Medium` – python3
 - [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
