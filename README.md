@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-45-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-20-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-46-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-21-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -42,6 +42,7 @@ Auto-synced by LeetSync.
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
+- [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 
 ### Binary Search
 
@@ -136,6 +137,7 @@ Auto-synced by LeetSync.
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
+- [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 
 ### Monotonic Stack
 
@@ -152,6 +154,7 @@ Auto-synced by LeetSync.
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1480. Running Sum of 1d Array](./array/1480-running-sum-of-1d-array/) `Easy` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
+- [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 
 ### Quickselect
 
@@ -217,6 +220,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
 - [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3

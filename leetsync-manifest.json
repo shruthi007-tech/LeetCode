@@ -940,6 +940,27 @@
         }
       ],
       "updatedAt": "2026-12-12T06:51:55.738Z"
+    },
+    {
+      "slug": "maximum-sum-of-an-hourglass",
+      "title": "Maximum Sum of an Hourglass",
+      "questionId": "2428",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "folder": "array/2428-maximum-sum-of-an-hourglass",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-12T09:20:03.545Z"
+        }
+      ],
+      "updatedAt": "2026-12-12T09:20:03.545Z"
     }
   ],
   "badges": null
