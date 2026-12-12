@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-43-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-18-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-44-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-19-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -23,6 +23,7 @@ Auto-synced by LeetSync.
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
 - [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+- [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
 - [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
@@ -95,6 +96,7 @@ Auto-synced by LeetSync.
 
 - [11. Container With Most Water](./array/0011-container-with-most-water/) `Medium` – python3
 - [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
+- [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 
 ### Hash Table
@@ -174,6 +176,7 @@ Auto-synced by LeetSync.
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+- [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
 
@@ -211,6 +214,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
 - [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3

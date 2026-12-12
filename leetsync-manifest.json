@@ -898,6 +898,27 @@
         }
       ],
       "updatedAt": "2026-12-12T03:39:36.082Z"
+    },
+    {
+      "slug": "minimum-number-of-arrows-to-burst-balloons",
+      "title": "Minimum Number of Arrows to Burst Balloons",
+      "questionId": "452",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "folder": "array/0452-minimum-number-of-arrows-to-burst-balloons",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-12T05:38:08.739Z"
+        }
+      ],
+      "updatedAt": "2026-12-12T05:38:08.739Z"
     }
   ],
   "badges": null
