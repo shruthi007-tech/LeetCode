@@ -877,6 +877,27 @@
         }
       ],
       "updatedAt": "2026-12-11T16:05:16.592Z"
+    },
+    {
+      "slug": "sqrtx",
+      "title": "Sqrt(x)",
+      "questionId": "69",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Binary Search",
+        "Newton's Method"
+      ],
+      "folder": "math/0069-sqrtx",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-12T03:39:36.081Z"
+        }
+      ],
+      "updatedAt": "2026-12-12T03:39:36.082Z"
     }
   ],
   "badges": null

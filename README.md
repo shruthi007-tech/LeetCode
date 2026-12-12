@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-42-blue) ![Easy](https://img.shields.io/badge/Easy-23-brightgreen) ![Medium](https://img.shields.io/badge/Medium-18-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-43-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-18-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -44,6 +44,7 @@ Auto-synced by LeetSync.
 ### Binary Search
 
 - [33. Search in Rotated Sorted Array](./array/0033-search-in-rotated-sorted-array/) `Medium` – python3
+- [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
@@ -122,6 +123,7 @@ Auto-synced by LeetSync.
 
 ### Math
 
+- [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 
@@ -134,6 +136,10 @@ Auto-synced by LeetSync.
 ### Monotonic Stack
 
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+
+### Newton's Method
+
+- [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 
 ### Prefix Sum
 
@@ -205,6 +211,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
 - [209. Minimum Size Subarray Sum](./array/0209-minimum-size-subarray-sum/) `Medium` – python3
