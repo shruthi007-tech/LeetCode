@@ -983,6 +983,28 @@
         }
       ],
       "updatedAt": "2026-12-12T09:48:22.370Z"
+    },
+    {
+      "slug": "non-overlapping-intervals",
+      "title": "Non-overlapping Intervals",
+      "questionId": "435",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy",
+        "Sorting"
+      ],
+      "folder": "array/0435-non-overlapping-intervals",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-12T09:56:24.880Z"
+        }
+      ],
+      "updatedAt": "2026-12-12T09:56:24.881Z"
     }
   ],
   "badges": null
