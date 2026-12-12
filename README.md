@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-46-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-21-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-47-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-22-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -41,6 +41,7 @@ Auto-synced by LeetSync.
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
+- [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 
@@ -130,6 +131,7 @@ Auto-synced by LeetSync.
 - [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
+- [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 
 ### Matrix
 
@@ -137,6 +139,7 @@ Auto-synced by LeetSync.
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
+- [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 
 ### Monotonic Stack
@@ -203,6 +206,7 @@ Auto-synced by LeetSync.
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
+- [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 
 ### Two Pointers
 
@@ -220,6 +224,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3

@@ -961,6 +961,28 @@
         }
       ],
       "updatedAt": "2026-12-12T09:20:03.545Z"
+    },
+    {
+      "slug": "number-of-laser-beams-in-a-bank",
+      "title": "Number of Laser Beams in a Bank",
+      "questionId": "2125",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Math",
+        "String",
+        "Matrix"
+      ],
+      "folder": "array/2125-number-of-laser-beams-in-a-bank",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-12T09:48:22.370Z"
+        }
+      ],
+      "updatedAt": "2026-12-12T09:48:22.370Z"
     }
   ],
   "badges": null
