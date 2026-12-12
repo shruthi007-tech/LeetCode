@@ -919,6 +919,27 @@
         }
       ],
       "updatedAt": "2026-12-12T05:38:08.739Z"
+    },
+    {
+      "slug": "spiral-matrix",
+      "title": "Spiral Matrix",
+      "questionId": "54",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "folder": "array/0054-spiral-matrix",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-12T06:51:55.737Z"
+        }
+      ],
+      "updatedAt": "2026-12-12T06:51:55.738Z"
     }
   ],
   "badges": null

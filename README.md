@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-44-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-19-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-45-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-20-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -13,6 +13,7 @@ Auto-synced by LeetSync.
 - [33. Search in Rotated Sorted Array](./array/0033-search-in-rotated-sorted-array/) `Medium` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
+- [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
@@ -131,6 +132,7 @@ Auto-synced by LeetSync.
 
 ### Matrix
 
+- [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
@@ -158,6 +160,7 @@ Auto-synced by LeetSync.
 
 ### Simulation
 
+- [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [1389. Create Target Array in the Given Order](./array/1389-create-target-array-in-the-given-order/) `Easy` – python3
 
 ### Sliding Window
@@ -214,6 +217,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
 - [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
