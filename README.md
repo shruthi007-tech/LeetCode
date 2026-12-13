@@ -234,9 +234,9 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [435. Non-overlapping Intervals](./array/0435-non-overlapping-intervals/) `Medium` – python3
 - [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
 - [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
-- [435. Non-overlapping Intervals](./array/0435-non-overlapping-intervals/) `Medium` – python3
 - [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
