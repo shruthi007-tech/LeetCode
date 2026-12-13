@@ -38,10 +38,10 @@ Given an `m x n` `matrix`, return *all elements of the* `matrix` *in spiral orde
 ```py
 class Solution:
     def spiralOrder(self, matrix: list[list[int]]) -> list[int]:
-        tr=0
-        br=len(matrix)-1
         lc=0
         rc=len(matrix[0])-1
+        tr=0
+        br=len(matrix)-1
         l=[]
         while tr<=br and lc<=rc:
             for c in range(lc,rc+1):
@@ -51,19 +51,14 @@ class Solution:
                 l.append(matrix[r][rc])
             rc-=1
             if tr<=br:
-                for c in range(rc,lc-1,-1):
+                for  c in range(rc,lc-1,-1):
                     l.append(matrix[br][c])
                 br-=1
-            
             if lc<=rc:
                 for r in range(br,tr-1,-1):
                     l.append(matrix[r][lc])
                 lc+=1
         return l
-                
-            
-
-            
 
         
 ```
