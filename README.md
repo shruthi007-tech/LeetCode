@@ -234,6 +234,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
@@ -249,7 +250,6 @@ Auto-synced by LeetSync.
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
-- [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3

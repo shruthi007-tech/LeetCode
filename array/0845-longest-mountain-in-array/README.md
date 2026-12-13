@@ -48,29 +48,27 @@ Given an integer array `arr`, return *the length of the longest subarray, which 
 ```py
 class Solution:
     def longestMountain(self, arr: list[int]) -> int:
-        i=0
-        ci=0
+        s=0
         ml=0
-        while ci<len(arr)-1:
-            if arr[ci]<arr[ci+1]:
-                fm=ci
-                li=0
-                ri=0
+        while s<len(arr)-1:
+            if arr[s]<arr[s+1]:
+                fm=s
+                l=0
+                r=0
                 while fm<len(arr)-1 and arr[fm]<arr[fm+1]:
-                    li=1
+                    l=1
                     fm+=1
                 while fm<len(arr)-1 and arr[fm]>arr[fm+1]:
-                    ri=1
+                    r=1
                     fm+=1
-                if ri==1 and li==1:
-                    ml=max(ml,(fm-ci)+1)
-                ci=fm
+                if l==1 and r==1:
+                    ml=max(ml,(fm-s)+1)
+                s=fm
             else:
-                ci+=1
+                s+=1
         return ml
-
         
 ```
 
-*Runtime: 13 ms · Memory: 20.3 MB*
+*Runtime: 14 ms · Memory: 20.5 MB*
 
