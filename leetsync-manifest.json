@@ -1005,6 +1005,27 @@
         }
       ],
       "updatedAt": "2026-12-12T09:56:24.881Z"
+    },
+    {
+      "slug": "merge-intervals",
+      "title": "Merge Intervals",
+      "questionId": "56",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Sorting",
+        "Quicksort"
+      ],
+      "folder": "array/0056-merge-intervals",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-13T10:40:19.508Z"
+        }
+      ],
+      "updatedAt": "2026-12-13T10:40:19.509Z"
     }
   ],
   "badges": null

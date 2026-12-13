@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-48-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-23-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-49-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-24-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -14,6 +14,7 @@ Auto-synced by LeetSync.
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
+- [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
@@ -167,6 +168,10 @@ Auto-synced by LeetSync.
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 
+### Quicksort
+
+- [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
+
 ### Simulation
 
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
@@ -183,6 +188,7 @@ Auto-synced by LeetSync.
 ### Sorting
 
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
+- [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
@@ -228,6 +234,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
 - [435. Non-overlapping Intervals](./array/0435-non-overlapping-intervals/) `Medium` – python3
 - [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
