@@ -54,20 +54,19 @@ The strings `s` and `t` can not be made identical as `'1'` needs to be mapped to
 ```py
 class Solution:
     def isIsomorphic(self, s: str, t: str) -> bool:
-        st={}
-        ts={}   
-
-
-        for a,b in zip(s,t):
-            if a in st and st[a]!=b:
+        s_to_t={}
+        t_to_s={}
+        for c1,c2 in zip(s,t):
+            if c1 in s_to_t and s_to_t[c1]!=c2:
                 return False
-            if b in ts and ts[b]!=a:
+            if c2 in t_to_s and t_to_s[c2]!=c1:
                 return False
-            st[a]=b
-            ts[b]=a
+            else:
+                s_to_t[c1]=c2
+                t_to_s[c2]=c1
         return True
-            
+        
 ```
 
-*Runtime: 7 ms · Memory: 19.2 MB*
+*Runtime: 6 ms · Memory: 19.1 MB*
 

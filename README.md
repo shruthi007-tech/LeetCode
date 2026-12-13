@@ -234,6 +234,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
@@ -243,7 +244,6 @@ Auto-synced by LeetSync.
 - [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 - [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
-- [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
 - [209. Minimum Size Subarray Sum](./array/0209-minimum-size-subarray-sum/) `Medium` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
