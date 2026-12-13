@@ -37,24 +37,22 @@ A subarray is a contiguous **non-empty** sequence of elements within an array.
 ```py
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
-        dic={}
-        dic[0]=1
+        d={}
+        d[0]=1
         count=0
         su=0
-        for val in nums:
-            su+=val
-            ps=su-k
-            if ps in dic:
-                count+=dic[ps]
-            if su in dic:
-                dic[su]+=1
+        for i in nums:
+            su+=i
+            a=su-k
+            if a in d:
+                count+=d[a]
+            if su in d:
+                d[su]+=1
             else:
-                dic[su]=1
+                d[su]=1
         return count
-
-
-        
+            
 ```
 
-*Runtime: 27 ms · Memory: 21.9 MB*
+*Runtime: 30 ms · Memory: 22.1 MB*
 
