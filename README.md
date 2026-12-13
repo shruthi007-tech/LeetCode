@@ -234,6 +234,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [435. Non-overlapping Intervals](./array/0435-non-overlapping-intervals/) `Medium` – python3
 - [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
@@ -275,7 +276,6 @@ Auto-synced by LeetSync.
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 - [1. Two Sum](./array/0001-two-sum/) `Easy` – python3
-- [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [33. Search in Rotated Sorted Array](./array/0033-search-in-rotated-sorted-array/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
