@@ -1,6 +1,6 @@
 class Solution:
     def findMinArrowShots(self, points: list[list[int]]) -> int:
-        points.sort(key=lambda lis:lis[1])
+        points.sort(key=lambda list:list[-1])
         arrow=points[0][1]
         count=1
         for i in range(1,len(points)):
@@ -13,5 +13,4 @@ class Solution:
                 count+=1
                 arrow=en
         return count
-
         
