@@ -1026,6 +1026,27 @@
         }
       ],
       "updatedAt": "2026-12-13T10:40:19.509Z"
+    },
+    {
+      "slug": "longest-consecutive-sequence",
+      "title": "Longest Consecutive Sequence",
+      "questionId": "128",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "folder": "array/0128-longest-consecutive-sequence",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-14T07:50:13.491Z"
+        }
+      ],
+      "updatedAt": "2026-12-14T07:50:13.492Z"
     }
   ],
   "badges": null

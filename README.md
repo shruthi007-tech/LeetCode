@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-49-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-24-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-50-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-25-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -16,6 +16,7 @@ Auto-synced by LeetSync.
 - [54. Spiral Matrix](./array/0054-spiral-matrix/) `Medium` – python3
 - [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
+- [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [209. Minimum Size Subarray Sum](./array/0209-minimum-size-subarray-sum/) `Medium` – python3
@@ -110,6 +111,7 @@ Auto-synced by LeetSync.
 
 - [1. Two Sum](./array/0001-two-sum/) `Easy` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
+- [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
@@ -232,8 +234,13 @@ Auto-synced by LeetSync.
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 
+### Union-Find
+
+- [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
+
 ## All Problems (most recent first)
 
+- [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
