@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-50-blue) ![Easy](https://img.shields.io/badge/Easy-24-brightgreen) ![Medium](https://img.shields.io/badge/Medium-25-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-51-blue) ![Easy](https://img.shields.io/badge/Easy-25-brightgreen) ![Medium](https://img.shields.io/badge/Medium-25-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -64,6 +64,10 @@ Auto-synced by LeetSync.
 ### Bit Manipulation
 
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
+
+### Bracket Sequences
+
+- [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 
 ### Bucket Sort
 
@@ -203,10 +207,12 @@ Auto-synced by LeetSync.
 
 ### Stack
 
+- [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 
 ### String
 
+- [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [125. Valid Palindrome](./two-pointers/0125-valid-palindrome/) `Easy` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
@@ -240,6 +246,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
