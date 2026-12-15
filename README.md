@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-55-blue) ![Easy](https://img.shields.io/badge/Easy-27-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-56-blue) ![Easy](https://img.shields.io/badge/Easy-28-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -29,6 +29,7 @@ Auto-synced by LeetSync.
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [435. Non-overlapping Intervals](./array/0435-non-overlapping-intervals/) `Medium` – python3
 - [452. Minimum Number of Arrows to Burst Balloons](./array/0452-minimum-number-of-arrows-to-burst-balloons/) `Medium` – python3
+- [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
@@ -131,6 +132,7 @@ Auto-synced by LeetSync.
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
+- [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [560. Subarray Sum Equals K](./array/0560-subarray-sum-equals-k/) `Medium` – python3
 - [771. Jewels and Stones](./hash-table/0771-jewels-and-stones/) `Easy` – python3
 - [1207. Unique Number of Occurrences](./array/1207-unique-number-of-occurrences/) `Easy` – python3
@@ -171,6 +173,7 @@ Auto-synced by LeetSync.
 ### Monotonic Stack
 
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+- [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 
 ### Newton's Method
 
@@ -227,6 +230,7 @@ Auto-synced by LeetSync.
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
+- [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 
 ### String
 
@@ -266,6 +270,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3

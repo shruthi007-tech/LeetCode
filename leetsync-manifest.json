@@ -1151,6 +1151,28 @@
         }
       ],
       "updatedAt": "2026-12-15T06:14:24.968Z"
+    },
+    {
+      "slug": "next-greater-element-i",
+      "title": "Next Greater Element I",
+      "questionId": "496",
+      "difficulty": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "folder": "array/0496-next-greater-element-i",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-15T06:41:09.858Z"
+        }
+      ],
+      "updatedAt": "2026-12-15T06:41:09.858Z"
     }
   ],
   "badges": null
