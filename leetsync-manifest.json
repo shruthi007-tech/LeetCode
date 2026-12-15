@@ -1068,6 +1068,26 @@
         }
       ],
       "updatedAt": "2026-12-15T03:38:27.352Z"
+    },
+    {
+      "slug": "min-stack",
+      "title": "Min Stack",
+      "questionId": "155",
+      "difficulty": "Medium",
+      "topics": [
+        "Stack",
+        "Design"
+      ],
+      "folder": "stack/0155-min-stack",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-15T03:55:05.150Z"
+        }
+      ],
+      "updatedAt": "2026-12-15T03:55:05.150Z"
     }
   ],
   "badges": null

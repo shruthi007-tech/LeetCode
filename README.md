@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-51-blue) ![Easy](https://img.shields.io/badge/Easy-25-brightgreen) ![Medium](https://img.shields.io/badge/Medium-25-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-52-blue) ![Easy](https://img.shields.io/badge/Easy-25-brightgreen) ![Medium](https://img.shields.io/badge/Medium-26-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -77,6 +77,10 @@ Auto-synced by LeetSync.
 
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
+
+### Design
+
+- [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 
 ### Divide and Conquer
 
@@ -209,6 +213,7 @@ Auto-synced by LeetSync.
 
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+- [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 
 ### String
 
@@ -246,6 +251,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
