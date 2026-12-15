@@ -1109,6 +1109,26 @@
         }
       ],
       "updatedAt": "2026-12-15T04:16:33.656Z"
+    },
+    {
+      "slug": "middle-of-the-linked-list",
+      "title": "Middle of the Linked List",
+      "questionId": "876",
+      "difficulty": "Easy",
+      "topics": [
+        "Linked List",
+        "Two Pointers"
+      ],
+      "folder": "linked-list/0876-middle-of-the-linked-list",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-15T05:01:11.797Z"
+        }
+      ],
+      "updatedAt": "2026-12-15T05:01:11.797Z"
     }
   ],
   "badges": null

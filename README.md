@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-53-blue) ![Easy](https://img.shields.io/badge/Easy-25-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-54-blue) ![Easy](https://img.shields.io/badge/Easy-26-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -137,6 +137,10 @@ Auto-synced by LeetSync.
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 
+### Linked List
+
+- [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
+
 ### Longest Increasing Subsequence
 
 - [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
@@ -245,6 +249,7 @@ Auto-synced by LeetSync.
 - [345. Reverse Vowels of a String](./two-pointers/0345-reverse-vowels-of-a-string/) `Easy` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
+- [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 
@@ -254,6 +259,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
