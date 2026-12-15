@@ -1088,6 +1088,27 @@
         }
       ],
       "updatedAt": "2026-12-15T03:55:05.150Z"
+    },
+    {
+      "slug": "evaluate-reverse-polish-notation",
+      "title": "Evaluate Reverse Polish Notation",
+      "questionId": "150",
+      "difficulty": "Medium",
+      "topics": [
+        "Array",
+        "Math",
+        "Stack"
+      ],
+      "folder": "array/0150-evaluate-reverse-polish-notation",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-15T04:16:33.656Z"
+        }
+      ],
+      "updatedAt": "2026-12-15T04:16:33.656Z"
     }
   ],
   "badges": null

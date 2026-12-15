@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-52-blue) ![Easy](https://img.shields.io/badge/Easy-25-brightgreen) ![Medium](https://img.shields.io/badge/Medium-26-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-53-blue) ![Easy](https://img.shields.io/badge/Easy-25-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -17,6 +17,7 @@ Auto-synced by LeetSync.
 - [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
 - [74. Search a 2D Matrix](./array/0074-search-a-2d-matrix/) `Medium` – python3
 - [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
+- [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [153. Find Minimum in Rotated Sorted Array](./array/0153-find-minimum-in-rotated-sorted-array/) `Medium` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [209. Minimum Size Subarray Sum](./array/0209-minimum-size-subarray-sum/) `Medium` – python3
@@ -143,6 +144,7 @@ Auto-synced by LeetSync.
 ### Math
 
 - [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
+- [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 - [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
@@ -213,6 +215,7 @@ Auto-synced by LeetSync.
 
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+- [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 
 ### String
@@ -251,6 +254,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
