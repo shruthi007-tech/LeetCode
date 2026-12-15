@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-54-blue) ![Easy](https://img.shields.io/badge/Easy-26-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-55-blue) ![Easy](https://img.shields.io/badge/Easy-27-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -104,6 +104,10 @@ Auto-synced by LeetSync.
 
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 
+### Floyd's Cycle Finding Algorithm
+
+- [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
+
 ### Greatest Common Divisor
 
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
@@ -121,6 +125,7 @@ Auto-synced by LeetSync.
 - [1. Two Sum](./array/0001-two-sum/) `Easy` – python3
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
+- [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
@@ -139,6 +144,7 @@ Auto-synced by LeetSync.
 
 ### Linked List
 
+- [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 
 ### Longest Increasing Subsequence
@@ -243,6 +249,7 @@ Auto-synced by LeetSync.
 - [11. Container With Most Water](./array/0011-container-with-most-water/) `Medium` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [125. Valid Palindrome](./two-pointers/0125-valid-palindrome/) `Easy` – python3
+- [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
 - [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
@@ -259,6 +266,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
