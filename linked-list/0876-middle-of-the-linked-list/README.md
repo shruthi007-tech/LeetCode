@@ -46,12 +46,12 @@ If there are two middle nodes, return **the second middle** node.
 class Solution:
     def middleNode(self, head: ListNode | None) -> ListNode | None:
         slow,fast=head,head
-        while fast is not None and fast.next is not None:
+        while fast and fast.next :
             slow=slow.next
             fast=fast.next.next
         return slow
     
 ```
 
-*Runtime: 0 ms · Memory: 19.3 MB*
+*Runtime: 0 ms · Memory: 19.2 MB*
 
