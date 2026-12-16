@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-57-blue) ![Easy](https://img.shields.io/badge/Easy-28-brightgreen) ![Medium](https://img.shields.io/badge/Medium-28-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-58-blue) ![Easy](https://img.shields.io/badge/Easy-29-brightgreen) ![Medium](https://img.shields.io/badge/Medium-28-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -84,6 +84,7 @@ Auto-synced by LeetSync.
 ### Design
 
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
+- [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 
 ### Divide and Conquer
 
@@ -190,6 +191,10 @@ Auto-synced by LeetSync.
 - [1732. Find the Highest Altitude](./array/1732-find-the-highest-altitude/) `Easy` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
 
+### Queue
+
+- [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
+
 ### Quickselect
 
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
@@ -232,6 +237,7 @@ Auto-synced by LeetSync.
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
+- [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 
@@ -273,6 +279,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
