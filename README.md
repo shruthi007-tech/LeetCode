@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-59-blue) ![Easy](https://img.shields.io/badge/Easy-30-brightgreen) ![Medium](https://img.shields.io/badge/Medium-28-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-60-blue) ![Easy](https://img.shields.io/badge/Easy-30-brightgreen) ![Medium](https://img.shields.io/badge/Medium-29-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -81,11 +81,16 @@ Auto-synced by LeetSync.
 - [347. Top K Frequent Elements](./array/0347-top-k-frequent-elements/) `Medium` – python3
 - [2225. Find Players With Zero or One Losses](./array/2225-find-players-with-zero-or-one-losses/) `Medium` – python3
 
+### Data Stream
+
+- [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
+
 ### Design
 
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
+- [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 
 ### Divide and Conquer
 
@@ -178,6 +183,7 @@ Auto-synced by LeetSync.
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
+- [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 
 ### Newton's Method
 
@@ -243,6 +249,7 @@ Auto-synced by LeetSync.
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
+- [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 
 ### String
 
@@ -282,6 +289,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
