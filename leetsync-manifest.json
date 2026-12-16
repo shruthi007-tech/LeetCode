@@ -1215,6 +1215,27 @@
         }
       ],
       "updatedAt": "2026-12-16T08:49:15.955Z"
+    },
+    {
+      "slug": "implement-queue-using-stacks",
+      "title": "Implement Queue using Stacks",
+      "questionId": "232",
+      "difficulty": "Easy",
+      "topics": [
+        "Stack",
+        "Design",
+        "Queue"
+      ],
+      "folder": "stack/0232-implement-queue-using-stacks",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-16T09:39:13.293Z"
+        }
+      ],
+      "updatedAt": "2026-12-16T09:39:13.293Z"
     }
   ],
   "badges": null
