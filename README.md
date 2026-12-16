@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-56-blue) ![Easy](https://img.shields.io/badge/Easy-28-brightgreen) ![Medium](https://img.shields.io/badge/Medium-27-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-57-blue) ![Easy](https://img.shields.io/badge/Easy-28-brightgreen) ![Medium](https://img.shields.io/badge/Medium-28-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -34,6 +34,7 @@ Auto-synced by LeetSync.
 - [605. Can Place Flowers](./array/0605-can-place-flowers/) `Easy` – python3
 - [643. Maximum Average Subarray I](./array/0643-maximum-average-subarray-i/) `Easy` – python3
 - [704. Binary Search](./array/0704-binary-search/) `Easy` – plaintext
+- [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 - [766. Toeplitz Matrix](./array/0766-toeplitz-matrix/) `Easy` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
@@ -174,6 +175,7 @@ Auto-synced by LeetSync.
 
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
+- [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 
 ### Newton's Method
 
@@ -231,6 +233,7 @@ Auto-synced by LeetSync.
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
+- [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 
 ### String
 
@@ -270,6 +273,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
