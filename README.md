@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-60-blue) ![Easy](https://img.shields.io/badge/Easy-30-brightgreen) ![Medium](https://img.shields.io/badge/Medium-29-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-61-blue) ![Easy](https://img.shields.io/badge/Easy-31-brightgreen) ![Medium](https://img.shields.io/badge/Medium-29-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -84,6 +84,7 @@ Auto-synced by LeetSync.
 ### Data Stream
 
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
+- [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 
 ### Design
 
@@ -91,6 +92,7 @@ Auto-synced by LeetSync.
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
+- [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 
 ### Divide and Conquer
 
@@ -202,6 +204,7 @@ Auto-synced by LeetSync.
 
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
+- [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 
 ### Quickselect
 
@@ -289,6 +292,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
