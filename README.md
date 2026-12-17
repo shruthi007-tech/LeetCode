@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-61-blue) ![Easy](https://img.shields.io/badge/Easy-31-brightgreen) ![Medium](https://img.shields.io/badge/Medium-29-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-62-blue) ![Easy](https://img.shields.io/badge/Easy-32-brightgreen) ![Medium](https://img.shields.io/badge/Medium-29-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -64,6 +64,10 @@ Auto-synced by LeetSync.
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 
+### Binary Tree
+
+- [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
+
 ### Bit Manipulation
 
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
@@ -85,6 +89,10 @@ Auto-synced by LeetSync.
 
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
+
+### Depth-First Search
+
+- [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 
 ### Design
 
@@ -246,6 +254,7 @@ Auto-synced by LeetSync.
 
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+- [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
@@ -270,6 +279,10 @@ Auto-synced by LeetSync.
 - [1768. Merge Strings Alternately](./two-pointers/1768-merge-strings-alternately/) `Easy` – python3
 - [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 
+### Tree
+
+- [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
+
 ### Two Pointers
 
 - [11. Container With Most Water](./array/0011-container-with-most-water/) `Medium` – python3
@@ -292,6 +305,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
