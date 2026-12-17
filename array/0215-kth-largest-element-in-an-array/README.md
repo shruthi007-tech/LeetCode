@@ -36,11 +36,17 @@ Can you solve it without sorting?
 ## Solution (python3)
 
 ```py
+import heapq
 class Solution:
     def findKthLargest(self, nums: list[int], k: int) -> int:
-        nums.sort(reverse=True)
-        return nums[k-1]
+        heap=[]
+        for num in nums:
+            heapq.heappush(heap,num)
+            if len(heap)>k:
+                heapq.heappop(heap)
+        return heap[0]
+        
 ```
 
-*Runtime: 49 ms · Memory: 31 MB*
+*Runtime: 97 ms · Memory: 31 MB*
 
