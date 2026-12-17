@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-62-blue) ![Easy](https://img.shields.io/badge/Easy-32-brightgreen) ![Medium](https://img.shields.io/badge/Medium-29-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-63-blue) ![Easy](https://img.shields.io/badge/Easy-33-brightgreen) ![Medium](https://img.shields.io/badge/Medium-29-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -66,6 +66,7 @@ Auto-synced by LeetSync.
 
 ### Binary Tree
 
+- [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 
 ### Bit Manipulation
@@ -92,6 +93,7 @@ Auto-synced by LeetSync.
 
 ### Depth-First Search
 
+- [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 
 ### Design
@@ -254,6 +256,7 @@ Auto-synced by LeetSync.
 
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
+- [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
@@ -281,6 +284,7 @@ Auto-synced by LeetSync.
 
 ### Tree
 
+- [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 
 ### Two Pointers
@@ -305,6 +309,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
