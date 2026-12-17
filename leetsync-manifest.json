@@ -1433,6 +1433,28 @@
         }
       ],
       "updatedAt": "2026-12-17T06:15:41.361Z"
+    },
+    {
+      "slug": "same-tree",
+      "title": "Same Tree",
+      "questionId": "100",
+      "difficulty": "Easy",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "folder": "tree/0100-same-tree",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-17T06:54:55.244Z"
+        }
+      ],
+      "updatedAt": "2026-12-17T06:54:55.244Z"
     }
   ],
   "badges": null
