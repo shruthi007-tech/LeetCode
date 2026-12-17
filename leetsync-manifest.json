@@ -1455,6 +1455,30 @@
         }
       ],
       "updatedAt": "2026-12-17T06:54:55.244Z"
+    },
+    {
+      "slug": "kth-largest-element-in-a-stream",
+      "title": "Kth Largest Element in a Stream",
+      "questionId": "703",
+      "difficulty": "Easy",
+      "topics": [
+        "Tree",
+        "Design",
+        "Binary Search Tree",
+        "Heap (Priority Queue)",
+        "Binary Tree",
+        "Data Stream"
+      ],
+      "folder": "tree/0703-kth-largest-element-in-a-stream",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-17T09:47:38.195Z"
+        }
+      ],
+      "updatedAt": "2026-12-17T09:47:38.196Z"
     }
   ],
   "badges": null
