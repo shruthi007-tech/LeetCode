@@ -1388,6 +1388,28 @@
         }
       ],
       "updatedAt": "2026-12-17T04:19:32.562Z"
+    },
+    {
+      "slug": "validate-binary-search-tree",
+      "title": "Validate Binary Search Tree",
+      "questionId": "98",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "folder": "tree/0098-validate-binary-search-tree",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-17T05:38:31.987Z"
+        }
+      ],
+      "updatedAt": "2026-12-17T05:38:31.987Z"
     }
   ],
   "badges": null

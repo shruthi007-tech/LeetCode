@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-66-blue) ![Easy](https://img.shields.io/badge/Easy-35-brightgreen) ![Medium](https://img.shields.io/badge/Medium-30-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-67-blue) ![Easy](https://img.shields.io/badge/Easy-35-brightgreen) ![Medium](https://img.shields.io/badge/Medium-31-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -64,9 +64,14 @@ Auto-synced by LeetSync.
 - [875. Koko Eating Bananas](./array/0875-koko-eating-bananas/) `Medium` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 
+### Binary Search Tree
+
+- [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
+
 ### Binary Tree
 
 - [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
+- [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
 - [102. Binary Tree Level Order Traversal](./tree/0102-binary-tree-level-order-traversal/) `Medium` – python3
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
@@ -102,6 +107,7 @@ Auto-synced by LeetSync.
 ### Depth-First Search
 
 - [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
+- [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
@@ -296,6 +302,7 @@ Auto-synced by LeetSync.
 ### Tree
 
 - [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
+- [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
 - [102. Binary Tree Level Order Traversal](./tree/0102-binary-tree-level-order-traversal/) `Medium` – python3
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
@@ -323,6 +330,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
 - [102. Binary Tree Level Order Traversal](./tree/0102-binary-tree-level-order-traversal/) `Medium` – python3
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
