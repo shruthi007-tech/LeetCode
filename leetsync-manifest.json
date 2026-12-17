@@ -1479,6 +1479,28 @@
         }
       ],
       "updatedAt": "2026-12-17T09:47:38.196Z"
+    },
+    {
+      "slug": "symmetric-tree",
+      "title": "Symmetric Tree",
+      "questionId": "101",
+      "difficulty": "Easy",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "folder": "tree/0101-symmetric-tree",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-17T10:03:59.803Z"
+        }
+      ],
+      "updatedAt": "2026-12-17T10:03:59.803Z"
     }
   ],
   "badges": null
