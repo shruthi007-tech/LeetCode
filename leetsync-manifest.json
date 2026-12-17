@@ -1323,6 +1323,28 @@
         }
       ],
       "updatedAt": "2026-12-17T03:22:09.331Z"
+    },
+    {
+      "slug": "binary-tree-postorder-traversal",
+      "title": "Binary Tree Postorder Traversal",
+      "questionId": "145",
+      "difficulty": "Easy",
+      "topics": [
+        "Stack",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree"
+      ],
+      "folder": "stack/0145-binary-tree-postorder-traversal",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-17T03:26:33.322Z"
+        }
+      ],
+      "updatedAt": "2026-12-17T03:26:33.323Z"
     }
   ],
   "badges": null
