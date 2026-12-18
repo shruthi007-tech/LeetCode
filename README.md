@@ -355,6 +355,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
@@ -369,7 +370,6 @@ Auto-synced by LeetSync.
 - [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
-- [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
