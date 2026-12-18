@@ -54,17 +54,17 @@ class Solution:
         stack=[]
         d={}
         for num in nums2:
-            while stack and num>stack[-1]:
+            while stack and stack[-1]<num:
                 x=stack.pop()
                 d[x]=num
             stack.append(num)
         res=[]
-        for num in nums1:
+        for num in  nums1:
             res.append(d.get(num,-1))
         return res
 
         
 ```
 
-*Runtime: 1 ms · Memory: 19.4 MB*
+*Runtime: 0 ms · Memory: 19.4 MB*
 

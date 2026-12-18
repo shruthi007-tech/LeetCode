@@ -358,6 +358,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
@@ -365,7 +366,6 @@ Auto-synced by LeetSync.
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
-- [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [101. Symmetric Tree](./tree/0101-symmetric-tree/) `Easy` – python3
