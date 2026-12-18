@@ -60,17 +60,17 @@ class Solution:
         if root is None:
             return None
         if root==p or root==q:
-            return root 
-        left= self.lowestCommonAncestor(root.left,p,q)
-        right= self.lowestCommonAncestor(root.right,p,q)
-        if left and right:
             return root
+        left=self.lowestCommonAncestor(root.left,p,q)
+        right=self.lowestCommonAncestor(root.right,p,q)
+        if left and right:
+            return root 
         if left:
             return left
         return right
 
-        
+         
 ```
 
-*Runtime: 134 ms · Memory: 50.6 MB*
+*Runtime: 159 ms · Memory: 50.6 MB*
 
