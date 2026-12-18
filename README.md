@@ -355,6 +355,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [101. Symmetric Tree](./tree/0101-symmetric-tree/) `Easy` – python3
 - [703. Kth Largest Element in a Stream](./tree/0703-kth-largest-element-in-a-stream/) `Easy` – python3
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
@@ -362,7 +363,6 @@ Auto-synced by LeetSync.
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3
 - [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
 - [102. Binary Tree Level Order Traversal](./tree/0102-binary-tree-level-order-traversal/) `Medium` – python3
-- [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
 - [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3

@@ -47,11 +47,10 @@ class Solution:
             return 0
         left=self.maxDepth(root.left)
         right=self.maxDepth(root.right)
-        return 1+ max(left,right)
-
-
+        return 1+max(left,right)
+        
         
 ```
 
-*Runtime: 3 ms · Memory: 22.3 MB*
+*Runtime: 3 ms · Memory: 22.4 MB*
 
