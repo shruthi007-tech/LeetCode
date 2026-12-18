@@ -11,4 +11,5 @@ class Solution:
         for num in nums1:
             res.append(d.get(num,-1))
         return res
+
         

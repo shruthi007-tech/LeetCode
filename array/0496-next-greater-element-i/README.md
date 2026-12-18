@@ -62,8 +62,9 @@ class Solution:
         for num in nums1:
             res.append(d.get(num,-1))
         return res
+
         
 ```
 
-*Runtime: 0 ms · Memory: 19.4 MB*
+*Runtime: 1 ms · Memory: 19.4 MB*
 
