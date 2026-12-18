@@ -63,16 +63,14 @@ class Solution:
         res=[]
         def preorder(root):
             if root is None:
-                return
+                return None
             res.append(root.val)
             preorder(root.left)
             preorder(root.right)
-        
         preorder(root)
         return res
-
         
 ```
 
-*Runtime: 1 ms · Memory: 19.1 MB*
+*Runtime: 0 ms · Memory: 19.3 MB*
 

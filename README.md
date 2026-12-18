@@ -363,6 +363,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
@@ -383,7 +384,6 @@ Auto-synced by LeetSync.
 - [102. Binary Tree Level Order Traversal](./tree/0102-binary-tree-level-order-traversal/) `Medium` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
 - [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
-- [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3

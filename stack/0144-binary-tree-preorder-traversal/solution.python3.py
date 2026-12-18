@@ -9,12 +9,10 @@ class Solution:
         res=[]
         def preorder(root):
             if root is None:
-                return
+                return None
             res.append(root.val)
             preorder(root.left)
             preorder(root.right)
-        
         preorder(root)
         return res
-
         
