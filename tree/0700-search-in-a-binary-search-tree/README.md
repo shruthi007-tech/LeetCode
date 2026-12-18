@@ -52,8 +52,9 @@ class Solution:
             else:
                 root=root.left
         return root
-       
+        
+        
 ```
 
-*Runtime: 0 ms · Memory: 20.8 MB*
+*Runtime: 0 ms · Memory: 20.6 MB*
 

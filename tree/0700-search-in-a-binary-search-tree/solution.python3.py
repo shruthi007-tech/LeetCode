@@ -12,4 +12,5 @@ class Solution:
             else:
                 root=root.left
         return root
-       
+        
+        
