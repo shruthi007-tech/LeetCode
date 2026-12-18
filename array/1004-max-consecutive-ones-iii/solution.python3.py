@@ -14,4 +14,4 @@ class Solution:
             max_len=max(max_len,length)
         return max_len
 
-        
+        """First we remove elements from the left until zero_count becomes ≤ k. Only then we calculate length."""

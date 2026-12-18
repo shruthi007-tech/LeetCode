@@ -358,6 +358,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
@@ -403,7 +404,6 @@ Auto-synced by LeetSync.
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
 - [1679. Max Number of K-Sum Pairs](./array/1679-max-number-of-k-sum-pairs/) `Medium` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
-- [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [1456. Maximum Number of Vowels in a Substring of Given Length](./string/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) `Medium` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
 - [334. Increasing Triplet Subsequence](./array/0334-increasing-triplet-subsequence/) `Medium` – python3
