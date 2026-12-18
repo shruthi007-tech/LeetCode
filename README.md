@@ -358,6 +358,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
 - [1004. Max Consecutive Ones III](./array/1004-max-consecutive-ones-iii/) `Medium` – python3
 - [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
@@ -380,7 +381,6 @@ Auto-synced by LeetSync.
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
-- [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
 - [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3

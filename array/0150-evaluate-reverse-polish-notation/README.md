@@ -63,12 +63,12 @@ class Solution:
     def evalRPN(self, tokens: list[str]) -> int:
         stack=[]
         for ch in tokens:
-            c=['+','-','*','/']
-            if ch not in c:
+            c=['+','-','/','*']
+            if ch not in c :
                 stack.append(int(ch))
             else:
-                b=stack.pop(-1)
-                a=stack.pop(-1)
+                b=stack.pop()
+                a=stack.pop()
                 if ch=='+':
                     res=a+b
                     stack.append(res)
@@ -85,5 +85,5 @@ class Solution:
         
 ```
 
-*Runtime: 3 ms · Memory: 20.4 MB*
+*Runtime: 2 ms · Memory: 20.6 MB*
 
