@@ -52,7 +52,6 @@ class StockSpanner:
 
     def __init__(self):
         self.stack=[]
-    
     def next(self, price: int) -> int:
         span=1
         while self.stack and self.stack[-1][0]<=price:
@@ -60,7 +59,6 @@ class StockSpanner:
             self.stack.pop()
         self.stack.append((price,span))
         return span
-
         
 
 
@@ -69,5 +67,5 @@ class StockSpanner:
 # param_1 = obj.next(price)
 ```
 
-*Runtime: 157 ms · Memory: 24 MB*
+*Runtime: 164 ms · Memory: 24.1 MB*
 
