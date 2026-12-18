@@ -363,6 +363,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
@@ -384,7 +385,6 @@ Auto-synced by LeetSync.
 - [94. Binary Tree Inorder Traversal](./stack/0094-binary-tree-inorder-traversal/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [232. Implement Queue using Stacks](./stack/0232-implement-queue-using-stacks/) `Easy` – python3
-- [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 - [155. Min Stack](./stack/0155-min-stack/) `Medium` – python3
