@@ -49,7 +49,6 @@ class Solution:
         right=self.maxDepth(root.right)
         return 1+max(left,right)
         
-        
 ```
 
 *Runtime: 3 ms · Memory: 22.4 MB*

@@ -363,6 +363,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [225. Implement Stack using Queues](./stack/0225-implement-stack-using-queues/) `Easy` – python3
@@ -375,7 +376,6 @@ Auto-synced by LeetSync.
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
 - [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
-- [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [101. Symmetric Tree](./tree/0101-symmetric-tree/) `Easy` – python3
 - [703. Kth Largest Element in a Stream](./tree/0703-kth-largest-element-in-a-stream/) `Easy` – python3
 - [215. Kth Largest Element in an Array](./array/0215-kth-largest-element-in-an-array/) `Medium` – python3
