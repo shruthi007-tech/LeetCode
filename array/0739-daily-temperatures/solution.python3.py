@@ -8,5 +8,4 @@ class Solution:
                 res[x]=i-x
             stack.append(i)
         return res
-
         

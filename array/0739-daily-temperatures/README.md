@@ -49,9 +49,8 @@ class Solution:
                 res[x]=i-x
             stack.append(i)
         return res
-
         
 ```
 
-*Runtime: 87 ms · Memory: 28.7 MB*
+*Runtime: 88 ms · Memory: 28.7 MB*
 
