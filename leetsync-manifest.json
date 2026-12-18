@@ -1522,6 +1522,26 @@
         }
       ],
       "updatedAt": "2026-12-18T06:38:32.399Z"
+    },
+    {
+      "slug": "reverse-linked-list",
+      "title": "Reverse Linked List",
+      "questionId": "206",
+      "difficulty": "Easy",
+      "topics": [
+        "Linked List",
+        "Recursion"
+      ],
+      "folder": "linked-list/0206-reverse-linked-list",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-18T13:16:31.745Z"
+        }
+      ],
+      "updatedAt": "2026-12-18T13:16:31.746Z"
     }
   ],
   "badges": null

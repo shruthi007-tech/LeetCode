@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-72-blue) ![Easy](https://img.shields.io/badge/Easy-39-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-73-blue) ![Easy](https://img.shields.io/badge/Easy-40-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -202,6 +202,7 @@ Auto-synced by LeetSync.
 ### Linked List
 
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
+- [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 
 ### Longest Increasing Subsequence
@@ -263,6 +264,10 @@ Auto-synced by LeetSync.
 ### Quicksort
 
 - [56. Merge Intervals](./array/0056-merge-intervals/) `Medium` – python3
+
+### Recursion
+
+- [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
 
 ### Simulation
 
@@ -358,6 +363,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
 - [496. Next Greater Element I](./array/0496-next-greater-element-i/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [20. Valid Parentheses](./string/0020-valid-parentheses/) `Easy` – python3
