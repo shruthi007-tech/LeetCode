@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-73-blue) ![Easy](https://img.shields.io/badge/Easy-40-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-74-blue) ![Easy](https://img.shields.io/badge/Easy-41-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -84,6 +84,7 @@ Auto-synced by LeetSync.
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
+- [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3
 - [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [703. Kth Largest Element in a Stream](./tree/0703-kth-largest-element-in-a-stream/) `Easy` – python3
@@ -102,6 +103,7 @@ Auto-synced by LeetSync.
 - [101. Symmetric Tree](./tree/0101-symmetric-tree/) `Easy` – python3
 - [102. Binary Tree Level Order Traversal](./tree/0102-binary-tree-level-order-traversal/) `Medium` – python3
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
+- [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
 
 ### Bucket Sort
 
@@ -127,6 +129,7 @@ Auto-synced by LeetSync.
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
+- [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3
 
 ### Design
@@ -337,6 +340,7 @@ Auto-synced by LeetSync.
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
+- [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3
 - [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [703. Kth Largest Element in a Stream](./tree/0703-kth-largest-element-in-a-stream/) `Easy` – python3
@@ -363,6 +367,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
 - [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3
 - [104. Maximum Depth of Binary Tree](./tree/0104-maximum-depth-of-binary-tree/) `Easy` – python3

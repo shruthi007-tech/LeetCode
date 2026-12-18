@@ -1542,6 +1542,28 @@
         }
       ],
       "updatedAt": "2026-12-18T13:16:31.746Z"
+    },
+    {
+      "slug": "invert-binary-tree",
+      "title": "Invert Binary Tree",
+      "questionId": "226",
+      "difficulty": "Easy",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "folder": "tree/0226-invert-binary-tree",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-18T16:35:04.970Z"
+        }
+      ],
+      "updatedAt": "2026-12-18T16:35:04.971Z"
     }
   ],
   "badges": null
