@@ -1501,6 +1501,27 @@
         }
       ],
       "updatedAt": "2026-12-17T10:03:59.803Z"
+    },
+    {
+      "slug": "search-in-a-binary-search-tree",
+      "title": "Search in a Binary Search Tree",
+      "questionId": "700",
+      "difficulty": "Easy",
+      "topics": [
+        "Tree",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "folder": "tree/0700-search-in-a-binary-search-tree",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-18T06:38:32.399Z"
+        }
+      ],
+      "updatedAt": "2026-12-18T06:38:32.399Z"
     }
   ],
   "badges": null

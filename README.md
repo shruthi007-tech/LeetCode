@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-71-blue) ![Easy](https://img.shields.io/badge/Easy-38-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-72-blue) ![Easy](https://img.shields.io/badge/Easy-39-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -71,6 +71,7 @@ Auto-synced by LeetSync.
 ### Binary Search Tree
 
 - [98. Validate Binary Search Tree](./tree/0098-validate-binary-search-tree/) `Medium` – python3
+- [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [703. Kth Largest Element in a Stream](./tree/0703-kth-largest-element-in-a-stream/) `Easy` – python3
 
 ### Binary Tree
@@ -84,6 +85,7 @@ Auto-synced by LeetSync.
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3
+- [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [703. Kth Largest Element in a Stream](./tree/0703-kth-largest-element-in-a-stream/) `Easy` – python3
 
 ### Bit Manipulation
@@ -331,6 +333,7 @@ Auto-synced by LeetSync.
 - [144. Binary Tree Preorder Traversal](./stack/0144-binary-tree-preorder-traversal/) `Easy` – python3
 - [145. Binary Tree Postorder Traversal](./stack/0145-binary-tree-postorder-traversal/) `Easy` – python3
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3
+- [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [703. Kth Largest Element in a Stream](./tree/0703-kth-largest-element-in-a-stream/) `Easy` – python3
 
 ### Two Pointers
@@ -355,6 +358,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [933. Number of Recent Calls](./design/0933-number-of-recent-calls/) `Easy` – python3
 - [901. Online Stock Span](./stack/0901-online-stock-span/) `Medium` – python3
 - [739. Daily Temperatures](./array/0739-daily-temperatures/) `Medium` – python3
