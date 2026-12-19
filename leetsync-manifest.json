@@ -1584,6 +1584,27 @@
         }
       ],
       "updatedAt": "2026-12-19T04:09:54.000Z"
+    },
+    {
+      "slug": "intersection-of-two-linked-lists",
+      "title": "Intersection of Two Linked Lists",
+      "questionId": "160",
+      "difficulty": "Easy",
+      "topics": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers"
+      ],
+      "folder": "hash-table/0160-intersection-of-two-linked-lists",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-19T04:27:05.671Z"
+        }
+      ],
+      "updatedAt": "2026-12-19T04:27:05.671Z"
     }
   ],
   "badges": null

@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-75-blue) ![Easy](https://img.shields.io/badge/Easy-42-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-76-blue) ![Easy](https://img.shields.io/badge/Easy-43-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -184,6 +184,7 @@ Auto-synced by LeetSync.
 - [49. Group Anagrams](./array/0049-group-anagrams/) `Medium` – python3
 - [128. Longest Consecutive Sequence](./array/0128-longest-consecutive-sequence/) `Medium` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
+- [160. Intersection of Two Linked Lists](./hash-table/0160-intersection-of-two-linked-lists/) `Easy` – python3
 - [205. Isomorphic Strings](./hash-table/0205-isomorphic-strings/) `Easy` – python3
 - [217. Contains Duplicate](./array/0217-contains-duplicate/) `Easy` – python3
 - [242. Valid Anagram](./hash-table/0242-valid-anagram/) `Easy` – python3
@@ -206,6 +207,7 @@ Auto-synced by LeetSync.
 
 - [21. Merge Two Sorted Lists](./linked-list/0021-merge-two-sorted-lists/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
+- [160. Intersection of Two Linked Lists](./hash-table/0160-intersection-of-two-linked-lists/) `Easy` – python3
 - [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
 
@@ -353,6 +355,7 @@ Auto-synced by LeetSync.
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [125. Valid Palindrome](./two-pointers/0125-valid-palindrome/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
+- [160. Intersection of Two Linked Lists](./hash-table/0160-intersection-of-two-linked-lists/) `Easy` – python3
 - [167. Two Sum II - Input Array Is Sorted](./array/0167-two-sum-ii-input-array-is-sorted/) `Medium` – python3
 - [283. Move Zeroes](./array/0283-move-zeroes/) `Easy` – python3
 - [344. Reverse String](./two-pointers/0344-reverse-string/) `Easy` – python3
@@ -369,6 +372,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [160. Intersection of Two Linked Lists](./hash-table/0160-intersection-of-two-linked-lists/) `Easy` – python3
 - [21. Merge Two Sorted Lists](./linked-list/0021-merge-two-sorted-lists/) `Easy` – python3
 - [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
 - [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
