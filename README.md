@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-74-blue) ![Easy](https://img.shields.io/badge/Easy-41-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-75-blue) ![Easy](https://img.shields.io/badge/Easy-42-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -204,6 +204,7 @@ Auto-synced by LeetSync.
 
 ### Linked List
 
+- [21. Merge Two Sorted Lists](./linked-list/0021-merge-two-sorted-lists/) `Easy` – python3
 - [141. Linked List Cycle](./hash-table/0141-linked-list-cycle/) `Easy` – python3
 - [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
 - [876. Middle of the Linked List](./linked-list/0876-middle-of-the-linked-list/) `Easy` – python3
@@ -270,6 +271,7 @@ Auto-synced by LeetSync.
 
 ### Recursion
 
+- [21. Merge Two Sorted Lists](./linked-list/0021-merge-two-sorted-lists/) `Easy` – python3
 - [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
 
 ### Simulation
@@ -367,6 +369,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [21. Merge Two Sorted Lists](./linked-list/0021-merge-two-sorted-lists/) `Easy` – python3
 - [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
 - [700. Search in a Binary Search Tree](./tree/0700-search-in-a-binary-search-tree/) `Easy` – python3
 - [236. Lowest Common Ancestor of a Binary Tree](./tree/0236-lowest-common-ancestor-of-a-binary-tree/) `Medium` – python3

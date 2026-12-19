@@ -1564,6 +1564,26 @@
         }
       ],
       "updatedAt": "2026-12-18T16:35:04.971Z"
+    },
+    {
+      "slug": "merge-two-sorted-lists",
+      "title": "Merge Two Sorted Lists",
+      "questionId": "21",
+      "difficulty": "Easy",
+      "topics": [
+        "Linked List",
+        "Recursion"
+      ],
+      "folder": "linked-list/0021-merge-two-sorted-lists",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-19T04:09:53.999Z"
+        }
+      ],
+      "updatedAt": "2026-12-19T04:09:54.000Z"
     }
   ],
   "badges": null
