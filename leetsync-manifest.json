@@ -1605,6 +1605,28 @@
         }
       ],
       "updatedAt": "2026-12-19T04:27:05.671Z"
+    },
+    {
+      "slug": "fibonacci-number",
+      "title": "Fibonacci Number",
+      "questionId": "509",
+      "difficulty": "Easy",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Recursion",
+        "Memoization"
+      ],
+      "folder": "math/0509-fibonacci-number",
+      "languages": [
+        {
+          "lang": "python3",
+          "ext": "py",
+          "fileName": "solution.python3.py",
+          "updatedAt": "2026-12-19T04:36:10.149Z"
+        }
+      ],
+      "updatedAt": "2026-12-19T04:36:10.150Z"
     }
   ],
   "badges": null

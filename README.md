@@ -2,7 +2,7 @@
 
 Auto-synced by LeetSync.
 
-![Total Solved](https://img.shields.io/badge/Total%20Solved-76-blue) ![Easy](https://img.shields.io/badge/Easy-43-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-77-blue) ![Easy](https://img.shields.io/badge/Easy-44-brightgreen) ![Medium](https://img.shields.io/badge/Medium-32-yellow) ![Hard](https://img.shields.io/badge/Hard-1-red)
 
 ## By Category
 
@@ -151,6 +151,7 @@ Auto-synced by LeetSync.
 - [42. Trapping Rain Water](./array/0042-trapping-rain-water/) `Hard` – python3
 - [392. Is Subsequence](./two-pointers/0392-is-subsequence/) `Easy` – python3
 - [435. Non-overlapping Intervals](./array/0435-non-overlapping-intervals/) `Medium` – python3
+- [509. Fibonacci Number](./math/0509-fibonacci-number/) `Easy` – python3
 - [845. Longest Mountain in Array](./array/0845-longest-mountain-in-array/) `Medium` – python3
 - [1493. Longest Subarray of 1's After Deleting One Element](./array/1493-longest-subarray-of-1s-after-deleting-one-element/) `Medium` – python3
 
@@ -224,6 +225,7 @@ Auto-synced by LeetSync.
 - [69. Sqrt(x)](./math/0069-sqrtx/) `Easy` – python3
 - [150. Evaluate Reverse Polish Notation](./array/0150-evaluate-reverse-polish-notation/) `Medium` – python3
 - [268. Missing Number](./array/0268-missing-number/) `Easy` – python3
+- [509. Fibonacci Number](./math/0509-fibonacci-number/) `Easy` – python3
 - [1071. Greatest Common Divisor of Strings](./math/1071-greatest-common-divisor-of-strings/) `Easy` – python3
 - [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 
@@ -235,6 +237,10 @@ Auto-synced by LeetSync.
 - [1572. Matrix Diagonal Sum](./array/1572-matrix-diagonal-sum/) `Easy` – python3
 - [2125. Number of Laser Beams in a Bank](./array/2125-number-of-laser-beams-in-a-bank/) `Medium` – python3
 - [2428. Maximum Sum of an Hourglass](./array/2428-maximum-sum-of-an-hourglass/) `Medium` – python3
+
+### Memoization
+
+- [509. Fibonacci Number](./math/0509-fibonacci-number/) `Easy` – python3
 
 ### Monotonic Stack
 
@@ -275,6 +281,7 @@ Auto-synced by LeetSync.
 
 - [21. Merge Two Sorted Lists](./linked-list/0021-merge-two-sorted-lists/) `Easy` – python3
 - [206. Reverse Linked List](./linked-list/0206-reverse-linked-list/) `Easy` – python3
+- [509. Fibonacci Number](./math/0509-fibonacci-number/) `Easy` – python3
 
 ### Simulation
 
@@ -372,6 +379,7 @@ Auto-synced by LeetSync.
 
 ## All Problems (most recent first)
 
+- [509. Fibonacci Number](./math/0509-fibonacci-number/) `Easy` – python3
 - [160. Intersection of Two Linked Lists](./hash-table/0160-intersection-of-two-linked-lists/) `Easy` – python3
 - [21. Merge Two Sorted Lists](./linked-list/0021-merge-two-sorted-lists/) `Easy` – python3
 - [226. Invert Binary Tree](./tree/0226-invert-binary-tree/) `Easy` – python3
